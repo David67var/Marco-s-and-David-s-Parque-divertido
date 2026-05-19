@@ -1,0 +1,120 @@
+
+
+
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>CONTACTO Y QUEJAS</title>
+<style type="text/css">
+    body {
+    background-image: url(OPCINION%20Y%20QUEJAS%20PHOTOSHOP.jpg%20definitivoooooo.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #FFFFFF;
+    }
+
+    
+    .barra-inferior {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        background-color: #000000; 
+        padding: 40px 0; 
+        display: flex;
+        justify-content: center; 
+        gap: 50px; 
+        border-top: 2px solid #FF8C00; 
+    }
+
+    
+    .btn-cuadro {
+        text-decoration: none;
+        padding: 15px 40px;
+        font-weight: bold;
+        font-size: 1.2em;
+        color: white;
+        text-transform: uppercase;
+        transition: all 0.3s ease;
+        border: none;
+        cursor: pointer;
+        min-width: 150px;
+        text-align: center;
+    }
+
+    
+    .inicio {
+        background-color: #FF8C00;
+    }
+
+    
+    .enviar {
+        background-color: #28a745;
+    }
+
+    
+    .btn-cuadro:hover {
+        transform: scale(1.1); 
+        filter: brightness(1.3); 
+        box-shadow: 0px 0px 20px rgba(255, 255, 255, 0.2);
+    }
+</style>
+</head>
+
+<body> 
+	<form id="form_quejas" name="form_quejas" method="post" action="ENVIADO FINAL.html">
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <table width="600" border="0" align="center" cellpadding="10" cellspacing="0" style="background-color: rgba(0,0,0,0.6); border: 2px solid #FF8C00; border-radius: 15px; margin-top: 50px;">
+    <tr>
+      <td colspan="2" align="center">
+        <h2 style="color: #FF8C00; font-family: Arial, sans-serif;">BUZÓN DE CONTACTO</h2>
+      </td>
+    </tr>
+    <tr>
+      <td width="216" align="right" valign="middle"><strong>NOMBRE COMPLETO:</strong></td>
+      <td width="344">
+        <input name="nombre" type="text" id="nombre" size="35">
+      </td>
+    </tr>
+    <tr>
+      <td align="right" valign="middle"><strong>CORREO ELECTRÓNICO:</strong></td>
+      <td>
+        <input name="email" type="text" id="email" size="35">
+      </td>
+    </tr>
+    <tr>
+      <td align="right" valign="middle"><strong>ASUNTO:</strong></td>
+      <td>
+        <select name="asunto" id="asunto">
+          <option value="queja">QUEJA</option>
+          <option value="pregunta">PREGUNTA</option>
+          <option value="sugerencia">SUGERENCIA</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td align="right" valign="top"><strong>MENSAJE:</strong></td>
+      <td>
+        <textarea name="mensaje" id="mensaje" cols="40" rows="5"></textarea>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" style="font-size: 14px; color: #CCC;">
+        * Todos los campos son obligatorios
+      </td>
+    </tr>
+  </table>
+</form>
+    <div class="barra-inferior">
+        <a href="index.html" target="_self" class="btn-cuadro inicio">INICIO</a>
+        <a href="ENVIADO FINAL.html" class="btn-cuadro enviar">ENVIAR</a>
+    </div>
+
+</body>
+</html>
